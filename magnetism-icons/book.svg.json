@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "RESOLVED",
+  "key": "cli.request",
+  "queryZh": "cli.request",
+  "provider": "lucide",
+  "requiredProviderVersion": "1.31.0",
+  "requiredStyle": "outline",
+  "requiredRenderMode": "css-mask",
+  "requireRuntimeColorBinding": true,
+  "resolutionMode": "explicit-selection",
+  "selectionRequired": false,
+  "sourceRuleId": null,
+  "providerVersion": "1.31.0",
+  "state": "base",
+  "variantState": "base",
+  "score": null,
+  "iconId": "lucide:book",
+  "iconName": "book",
+  "canonicalZh": "书籍",
+  "confidence": 0.95,
+  "assetPath": "book.svg",
+  "accessibleName": "合上课本",
+  "decorative": true,
+  "size": 20,
+  "strokeWidth": 1.75,
+  "visualStyle": "outline",
+  "paintModel": "currentColor-stroke",
+  "tintable": true,
+  "renderModes": {
+    "inline-svg": {
+      "supported": true,
+      "colorBinding": "inherits-currentColor"
+    },
+    "css-mask": {
+      "supported": true,
+      "colorBinding": "consumer-color",
+      "singleColorOnly": true
+    },
+    "external-img": {
+      "supported": true,
+      "colorBinding": "source-svg-only",
+      "inheritsCurrentColor": false
+    }
+  },
+  "variantFamily": "lucide:book",
+  "statePairSuitable": false,
+  "statePairDecision": null,
+  "allowedStateMeanings": [],
+  "statePairRole": null,
+  "recommendedSizes": [
+    16,
+    18,
+    20,
+    24
+  ],
+  "capabilityCompatibility": {
+    "requestedStyle": "outline",
+    "resolvedStyle": "outline",
+    "requestedPaintModel": null,
+    "resolvedPaintModel": "currentColor-stroke",
+    "degraded": false
+  },
+  "visualSha256": "4a5ce08d69089ba24b00ba3af365c1c15359d669778c38392ff5f232f76a7135",
+  "sourceSha256": "434a28b986bd4ac12ca4ee9bc72271c5d98e227dbf1261f6fe0a9d10258afac1",
+  "candidates": [],
+  "outputFile": "book.svg",
+  "exportedSvgSha256": "17353280b7cd67f0f0242e32bc7be40cb66e4669028edeab409bac1597b6ed16"
+}

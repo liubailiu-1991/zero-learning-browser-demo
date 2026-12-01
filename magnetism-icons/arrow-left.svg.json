@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "RESOLVED",
+  "key": "cli.request",
+  "queryZh": "cli.request",
+  "provider": "lucide",
+  "requiredProviderVersion": "1.31.0",
+  "requiredStyle": "outline",
+  "requiredRenderMode": "css-mask",
+  "requireRuntimeColorBinding": true,
+  "resolutionMode": "explicit-selection",
+  "selectionRequired": false,
+  "sourceRuleId": null,
+  "providerVersion": "1.31.0",
+  "state": "base",
+  "variantState": "base",
+  "score": null,
+  "iconId": "lucide:arrow-left",
+  "iconName": "arrow-left",
+  "canonicalZh": "左箭头",
+  "confidence": 0.95,
+  "assetPath": "arrow-left.svg",
+  "accessibleName": "返回课本",
+  "decorative": true,
+  "size": 20,
+  "strokeWidth": 1.75,
+  "visualStyle": "outline",
+  "paintModel": "currentColor-stroke",
+  "tintable": true,
+  "renderModes": {
+    "inline-svg": {
+      "supported": true,
+      "colorBinding": "inherits-currentColor"
+    },
+    "css-mask": {
+      "supported": true,
+      "colorBinding": "consumer-color",
+      "singleColorOnly": true
+    },
+    "external-img": {
+      "supported": true,
+      "colorBinding": "source-svg-only",
+      "inheritsCurrentColor": false
+    }
+  },
+  "variantFamily": "lucide:arrow-left",
+  "statePairSuitable": false,
+  "statePairDecision": null,
+  "allowedStateMeanings": [],
+  "statePairRole": null,
+  "recommendedSizes": [
+    16,
+    18,
+    20,
+    24
+  ],
+  "capabilityCompatibility": {
+    "requestedStyle": "outline",
+    "resolvedStyle": "outline",
+    "requestedPaintModel": null,
+    "resolvedPaintModel": "currentColor-stroke",
+    "degraded": false
+  },
+  "visualSha256": "51a979337e1f5b2caaa62b05ad86bab205f4da45933f44669455924d0c0043a8",
+  "sourceSha256": "8e41b6755fc3f0b42f1501b1dfe976ec074152a066c74c0444edb15e1c3f5d57",
+  "candidates": [],
+  "outputFile": "arrow-left.svg",
+  "exportedSvgSha256": "eb3fa882e55be5cb13450518d25acc81d4b9f0911a7217472328482397616974"
+}

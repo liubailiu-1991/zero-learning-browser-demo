@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "RESOLVED",
+  "key": "cli.request",
+  "queryZh": "cli.request",
+  "provider": "lucide",
+  "requiredProviderVersion": "1.31.0",
+  "requiredStyle": "outline",
+  "requiredRenderMode": "css-mask",
+  "requireRuntimeColorBinding": true,
+  "resolutionMode": "explicit-selection",
+  "selectionRequired": false,
+  "sourceRuleId": null,
+  "providerVersion": "1.31.0",
+  "state": "base",
+  "variantState": "base",
+  "score": null,
+  "iconId": "lucide:chevron-down",
+  "iconName": "chevron-down",
+  "canonicalZh": "向下折角",
+  "confidence": 0.95,
+  "assetPath": "chevron-down.svg",
+  "accessibleName": "展开选项",
+  "decorative": true,
+  "size": 20,
+  "strokeWidth": 1.75,
+  "visualStyle": "outline",
+  "paintModel": "currentColor-stroke",
+  "tintable": true,
+  "renderModes": {
+    "inline-svg": {
+      "supported": true,
+      "colorBinding": "inherits-currentColor"
+    },
+    "css-mask": {
+      "supported": true,
+      "colorBinding": "consumer-color",
+      "singleColorOnly": true
+    },
+    "external-img": {
+      "supported": true,
+      "colorBinding": "source-svg-only",
+      "inheritsCurrentColor": false
+    }
+  },
+  "variantFamily": "lucide:chevron-down",
+  "statePairSuitable": false,
+  "statePairDecision": null,
+  "allowedStateMeanings": [],
+  "statePairRole": null,
+  "recommendedSizes": [
+    16,
+    18,
+    20,
+    24
+  ],
+  "capabilityCompatibility": {
+    "requestedStyle": "outline",
+    "resolvedStyle": "outline",
+    "requestedPaintModel": null,
+    "resolvedPaintModel": "currentColor-stroke",
+    "degraded": false
+  },
+  "visualSha256": "83bb763394d8a0e30e150e44f5f7a9626ce322f233ad5b8fa6e5ef4f11a7f4c1",
+  "sourceSha256": "c874fbf4be1ab273790eff2e16028a017df037dc8392d8585219514615569c03",
+  "candidates": [],
+  "outputFile": "chevron-down.svg",
+  "exportedSvgSha256": "6510813ae9b318a233c0271657a18cb32abe1a9c02c4685ddc9e6f62af5ffe58"
+}

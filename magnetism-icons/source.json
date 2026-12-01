@@ -1,0 +1,101 @@
+{
+  "provider": "lucide",
+  "providerVersion": "1.31.0",
+  "catalogRevision": 4,
+  "catalogSha256": "889faa93867f198e4df5859cc4166515d703bd4279d10e69da4a63d79ecb164e",
+  "license": "ISC",
+  "source": "https://github.com/lucide-icons/lucide",
+  "selection": "Explicit selections from the existing local Chinese semantic provider; decorative glyphs inherit parent button accessible names.",
+  "icons": [
+    {
+      "id": "lucide:arrow-left",
+      "label": "返回课本",
+      "file": "arrow-left.svg",
+      "sha256": "eb3fa882e55be5cb13450518d25acc81d4b9f0911a7217472328482397616974"
+    },
+    {
+      "id": "lucide:chevron-left",
+      "label": "上一页",
+      "file": "chevron-left.svg",
+      "sha256": "aeb24e9bb63142602774a87583c8469d9e401583f7a539baae1b4897174257f3"
+    },
+    {
+      "id": "lucide:chevron-right",
+      "label": "下一页",
+      "file": "chevron-right.svg",
+      "sha256": "cd8328882784a4dad4142e5183232d88bae2146f1aa2d12bfc771f7749b98820"
+    },
+    {
+      "id": "lucide:chevron-down",
+      "label": "展开选项",
+      "file": "chevron-down.svg",
+      "sha256": "6510813ae9b318a233c0271657a18cb32abe1a9c02c4685ddc9e6f62af5ffe58"
+    },
+    {
+      "id": "lucide:minus",
+      "label": "缩小视图",
+      "file": "minus.svg",
+      "sha256": "9ee1dec506ea4d64da7ef965cf736dc6a2bbbbce06015d7217376c05a0ec9902"
+    },
+    {
+      "id": "lucide:plus",
+      "label": "放大视图",
+      "file": "plus.svg",
+      "sha256": "fe1a4f5b49a038ad5bbaa91e37425320899f2ff285c24a8790599020693111aa"
+    },
+    {
+      "id": "lucide:rotate-ccw",
+      "label": "复位视图",
+      "file": "rotate-ccw.svg",
+      "sha256": "5de0f96e6bcdd651cd2b258f27c4f61d970d1e81da7f0968780e8c4cfb9f1c66"
+    },
+    {
+      "id": "lucide:maximize",
+      "label": "整体观察",
+      "file": "maximize.svg",
+      "sha256": "687a66587fed23778aaec9a47108d0c54f4d6545f4e7b95e235ea6c64aa77e37"
+    },
+    {
+      "id": "lucide:power",
+      "label": "电路通断",
+      "file": "power.svg",
+      "sha256": "93fabaf76663bed3fd653bf6f1bb1dd2f67f1010ff7a01a6031d5de28be019f2"
+    },
+    {
+      "id": "lucide:arrow-left-right",
+      "label": "反接电源",
+      "file": "arrow-left-right.svg",
+      "sha256": "ac767f0e96194601c49c778eb0ab8c6c2762943f86e20583ab8c4661e9e82cab"
+    },
+    {
+      "id": "lucide:play",
+      "label": "开始演示",
+      "file": "play.svg",
+      "sha256": "02f1f6e3b8cc229e96f6df36d2ddbd43a9bf0df016ee6b6ba20a03eadaec5153"
+    },
+    {
+      "id": "lucide:pause",
+      "label": "暂停演示",
+      "file": "pause.svg",
+      "sha256": "fd6ad8d3164c54eeacd523b3b9ca164c151198d6ad4b2c0845a8d15e3995c5de"
+    },
+    {
+      "id": "lucide:book-open",
+      "label": "打开课本",
+      "file": "book-open.svg",
+      "sha256": "7c556af2b9624000b2e7ab8b74b7afe23cbe1fc8c294d12a9e4efd45e455fd1b"
+    },
+    {
+      "id": "lucide:book",
+      "label": "合上课本",
+      "file": "book.svg",
+      "sha256": "17353280b7cd67f0f0242e32bc7be40cb66e4669028edeab409bac1597b6ed16"
+    },
+    {
+      "id": "lucide:arrow-up-right",
+      "label": "打开实验",
+      "file": "arrow-up-right.svg",
+      "sha256": "dd97fc9fe4ca8f7b5d5b92657a826b2a2c74d848d1de8bb8c29d4a6168f81a76"
+    }
+  ]
+}
